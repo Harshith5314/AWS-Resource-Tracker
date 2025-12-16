@@ -36,7 +36,9 @@ Before running this script, ensure your system has the following installed:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/aws-resource-tracker.git](https://github.com/YOUR_USERNAME/aws-resource-tracker.git)
+git clone https://github.com/Harshith1323/aws-resource-tracker.git
+```
+```
 cd aws-resource-tracker
 ```
 ### 2. Make the Script Executable
@@ -85,5 +87,8 @@ Print list of EC2 Instances
 Print list of Lambda Functions
 ```
 
-# 👤 Author
-Harshith Kaduluri
+## 👤 Author
+
+**Harshith Kaduluri**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Harshith-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshithkaduluri5314/)
